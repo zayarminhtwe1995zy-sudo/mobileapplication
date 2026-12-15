@@ -2,39 +2,125 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale = 1.0" />
-    <title>おみくじゲーム</title>
-    <link rel="icon" href="./favicon.ico" />
-    <link rel="stylesheet" href="./css/omikuji.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mobile application</title>
+    <meta name="description" content="mobile application" />
+
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/index.css" />
   </head>
 
   <body>
-    <div class="shutter opening"></div>
-    <!--01-04 add-->
-    <div class="wrapper" title="大吉だといいね～">
-      <div class="back">
-        <button id="btn99" class="btn" type="button" onclick="history.back()">
-          back
-        </button>
-      </div>
+    <!-- 見出し（みだし） -->
+    <header class="header">
+      <h1>mobile application</h1>
+    </header>
 
-      <header>今日のあなたの運勢は?</header>
+    <!-- 作成したアプリ -->
+    <main>
+      <section class="container">
+        <h2>作成したアプリ</h2>
+        <div class="sub_container">
+          <div class="item01">
+            <a href="./01_omikuji01-10/omikuji.html" title="01-10.sound"
+              ><img
+                src="img/omikuji2.png"
+                alt="01-10.omikuji"
+                class="img_fit"
+              /><br />おみくじ</a
+            >
+          </div>
+          <div class="item01">
+            <a
+              href="./01_omikuji01-12/omikuji.html"
+              title="01-12.同じ内容が続けて出ないようにする。 "
+              ><img
+                src="img/omikuji3.png"
+                alt="01-12.omikuji"
+              /><br />おみくじ２</a
+            >
+          </div>
+          <div class="item01">
+            <a href="./01_omikuji_kimetsu/omikuji_kimetsu.html" title="鬼滅の刃"
+              ><img
+                src="img/zenitsu.png"
+                alt="鬼滅の刃おみくじ"
+              /><br />鬼滅の刃<br />おみくじ</a
+            >
+          </div>
+        </div>
+        <div class="sub_container">
+          <div class="item01">
+            <a
+              href="./03_calculator_02/calculator.html"
+              title="03-02. Calculator（関数）"
+              ><img src="img/calc1.jpg" alt="簡単な計算機" /><br />計算機１</a
+            >
+          </div>
+          <div class="item01">
+            <a
+              href="./03_calculator_03/calculator.html"
+              title="03-03. Calculator　イコールをボタンにする"
+              ><img src="img/calc2.jpg" alt="簡単な計算機" /><br />計算機２</a
+            >
+          </div>
+          <div class="item01">
+            <a
+              href="./03_calculator_(button)_02/calculator_button.html"
+              title="03-05. Calculator（キーボードイベント）"
+              ><img
+                src="img/calc3.jpg"
+                alt="全部ボタンの計算機"
+              /><br />計算機３</a
+            >
+          </div>
+        </div>
+        <div class="sub_container">
+          <div class="item01">
+            <a href="./04-10_memo/memo.html" title="04-10.EventDelefation"
+              ><img src="img/memo5.png" alt="memo v5" /><br />memo</a
+            >
+          </div>
+        </div>
+        <div class="sub_container">
+          <div class="item02">
+            <a href="./05-06_tic_tac_toe/tic_tac_toe.html" title="05-06. sound"
+              ><img
+                src="./img/azarashi.png"
+                alt="〇✖ゲーム（二人用）"
+              />〇×ゲーム<br />2人用</a
+            >
+          </div>
+          <div class="item02">
+            <a
+              href="./05-09_tic_tac_toe/tic_tac_toe.html"
+              title="05-09. vs computer level付き"
+              ><img
+                src="img/bear.png"
+                alt="〇✖ゲームvs compute"
+              /><br />〇×ゲーム<br />vs computer</a
+            >
+          </div>
+        </div>
+        <div class="sub_container">
+          <div class="item02">
+            <a href="./08_touch_the_numbers/touch_the_numbers.html" title=""
+              ><img
+                src="img/touch_the_numbers.png"
+                alt="数字を順番に押すゲーム"
+              /><br />touch the numbers</a
+            >
+          </div>
+        </div>
 
-      <div class="omikuji">
-        <div id="btn1"></div>
-        <div id="omikujiText">なにができるかな?</div>
-      </div>
+        <div class="filler01"></div>
+      </section>
 
+      <!-- フッター -->
       <footer>
-        <p>Copyright 2026 257150 Seicou</p>
+        <p>Copyright 2026 Seicou</p>
       </footer>
-    </div>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="./assets/snowfall.jquery.min.js"></script>
-    <script src="./assets/jquery.lettering.js"></script>
-    <script src="./assets/jquery.textillate.js"></script>
-
-    <script src="js/omikuji.js"></script>
+    </main>
+    <script src="js/index.js"></script>
   </body>
 </html>
